@@ -34,6 +34,10 @@ The objective was to create and deploy a **custom ERC-20 token** using Solidity 
 
 ---
 
+
+##My explorer link on polygonscan
+https://amoy.polygonscan.com/address/0x47Bb3edd77CFf21A70bC27d049aD3338D86008Ac
+
 ## 💻 Contract Code (MyToken.sol)
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -58,3 +62,4 @@ contract MyToken is ERC20, Ownable {
         _mint(to, amount);
     }
 }
+
